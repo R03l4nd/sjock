@@ -1,0 +1,514 @@
+{
+  "events": [
+    {
+      "id": "fri-1",
+      "day": "vrijdag",
+      "startTime": "16:00",
+      "endTime": "16:25",
+      "artist": "Koninklijke Harmonie De Vriendenkring",
+      "stage": "Mainstage",
+      "bio": "De traditionele en feestelijke opener van het Sjock weekend! Deze lokale harmonie brengt al jaren de weide meteen in de juiste festivalsfeer met unieke fanfare-uitvoeringen.",
+      "spotifyUrl": "https://open.spotify.com/artist/33yR5xS2Z1G9gM93uMh18m"
+    },
+    {
+      "id": "fri-2",
+      "day": "vrijdag",
+      "startTime": "16:30",
+      "endTime": "17:15",
+      "artist": "Daddy Long Legs",
+      "stage": "Titty Twister",
+      "bio": "Rauwe, niet te stoppen garagerock en blues uit New York. Met mondharmonica, stompend gitaarwerk en explosieve energie blazen zij de Titty Twister omver.",
+      "spotifyUrl": "https://open.spotify.com/artist/4X9z5Xw3fJtPjOq8X1sQ1X"
+    },
+    {
+      "id": "fri-3",
+      "day": "vrijdag",
+      "startTime": "17:20",
+      "endTime": "18:05",
+      "artist": "The Queers",
+      "stage": "Bang Bang Stage",
+      "bio": "Legendarische Amerikaanse punkrockband gevormd in 1981 door Joe Queer. Staan bekend om hun razendsnelle Ramones-core pop-punk en hilarisch-snotterige teksten.",
+      "spotifyUrl": "https://open.spotify.com/artist/4uGkIeWkL1B7KqQGqZ312k"
+    },
+    {
+      "id": "fri-4",
+      "day": "vrijdag",
+      "startTime": "17:25",
+      "endTime": "18:10",
+      "artist": "Minko",
+      "stage": "Mainstage",
+      "bio": "Energieke roots, blues en rockabilly vibe. Minko brengt een moderne draai aan klassieke jaren '50 gitaarriffs en opzwepende ritmes.",
+      "spotifyUrl": "https://open.spotify.com/artist/2XhK5m49gK8lYgP7zQ9R11"
+    },
+    {
+      "id": "fri-5",
+      "day": "vrijdag",
+      "startTime": "18:15",
+      "endTime": "19:05",
+      "artist": "Ellis Bullard",
+      "stage": "Titty Twister",
+      "bio": "Hard-honky tonk en outlaw country uit Austin, Texas. Bullard brengt de echte traditionele countrysound terug naar het podium met vette gitaarsolo's.",
+      "spotifyUrl": "https://open.spotify.com/artist/1RFoIsTuA1AU2H5oT6k12Q"
+    },
+    {
+      "id": "fri-6",
+      "day": "vrijdag",
+      "startTime": "19:10",
+      "endTime": "20:00",
+      "artist": "Mariachi El Bronx",
+      "stage": "Mainstage",
+      "bio": "Het alter-ego van de hardcore punkband The Bronx. Gehuld in traditionele charro-pakken spelen zij spetterende en authentieke Mariachi-folk.",
+      "spotifyUrl": "https://open.spotify.com/artist/01CchC6UqZlXbQdM5V3B1A"
+    },
+    {
+      "id": "fri-7",
+      "day": "vrijdag",
+      "startTime": "19:10",
+      "endTime": "20:00",
+      "artist": "The Untamed Youth",
+      "stage": "Bang Bang Stage",
+      "bio": "Klassieke surf & garage rock 'n' roll onder leiding van Deke Dickerson. Rauwe jaren '60 instrumentalen en energieke zang.",
+      "spotifyUrl": "https://open.spotify.com/artist/6S3x5fKz34m12Qp9W8eX11"
+    },
+    {
+      "id": "fri-8",
+      "day": "vrijdag",
+      "startTime": "20:05",
+      "endTime": "20:55",
+      "artist": "Emily Nenni",
+      "stage": "Titty Twister",
+      "bio": "Aanstekelijke honky-tonk en outlaw country zangeres uit Nashville. Haar muziek zit vol humor, dansbare ritmes en eerlijke verhalen.",
+      "spotifyUrl": "https://open.spotify.com/artist/3P9x8S13mKl1yQ89mZ2K1a"
+    },
+    {
+      "id": "fri-9",
+      "day": "vrijdag",
+      "startTime": "21:00",
+      "endTime": "21:55",
+      "artist": "JD McPherson",
+      "stage": "Mainstage",
+      "bio": "Meesterlijke mengelmoes van jaren '50 rock 'n' roll, R&B en moderne productie. Bekend van hits als 'North Side Gal' en zijn fantastische gitaarspel.",
+      "spotifyUrl": "https://open.spotify.com/artist/0R6C23GkQ4L5N681qXgX7a"
+    },
+    {
+      "id": "fri-10",
+      "day": "vrijdag",
+      "startTime": "21:00",
+      "endTime": "21:55",
+      "artist": "The Lords of Altamont",
+      "stage": "Bang Bang Stage",
+      "bio": "Ronkende garagefuzz, psychedelische orgels en MC5-achtige MC-chaos direct uit Los Angeles. Puur biker-garage rock geweld.",
+      "spotifyUrl": "https://open.spotify.com/artist/7z2m6x12X9qX8M5aB3C1dE"
+    },
+    {
+      "id": "fri-11",
+      "day": "vrijdag",
+      "startTime": "22:00",
+      "endTime": "22:55",
+      "artist": "Vandoliers",
+      "stage": "Titty Twister",
+      "bio": "High-octane mix van punk rock, Tex-Mex en country. Een unieke band uit Texas met blaasinstrumenten, viool en een bak energie.",
+      "spotifyUrl": "https://open.spotify.com/artist/2S2x8P8Qx4m1yQ9X8zK2a1"
+    },
+    {
+      "id": "fri-12",
+      "day": "vrijdag",
+      "startTime": "23:00",
+      "endTime": "00:15",
+      "artist": "Chris Isaak",
+      "stage": "Mainstage",
+      "bio": "De absolute headliner van vrijdag! Met zijn iconische croonerstem, prachtig gitaarwerk en wereldhits zoals 'Wicked Game' en 'Baby Did a Bad Bad Thing'.",
+      "spotifyUrl": "https://open.spotify.com/artist/142994L6fG0B2XvR1f8p8a"
+    },
+    {
+      "id": "fri-13",
+      "day": "vrijdag",
+      "startTime": "23:00",
+      "endTime": "23:50",
+      "artist": "Split Dogs",
+      "stage": "Bang Bang Stage",
+      "bio": "Rauwe, snelle punk 'n' roll uit het Verenigd Koninkrijk. Snelle riffs, schreeuwende vocalen en een meedogenloze podiumpresentatie.",
+      "spotifyUrl": "https://open.spotify.com/artist/5P2m8S13xKl1yQ89mZ2K1b"
+    },
+    {
+      "id": "sat-1",
+      "day": "zaterdag",
+      "startTime": "12:30",
+      "endTime": "13:00",
+      "artist": "Bikini Beach",
+      "stage": "Mainstage",
+      "bio": "Fuzz-drenched surf punk trio. Brengt snelle, galmende gitaren en ronkende baslijnen om de zaterdag op de Mainstage af te trappen.",
+      "spotifyUrl": "https://open.spotify.com/artist/3P9x8S13mKl1yQ89mZ2K1c"
+    },
+    {
+      "id": "sat-2",
+      "day": "zaterdag",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "artist": "Dion Lunadon",
+      "stage": "Titty Twister",
+      "bio": "Ex-bassist van A Place To Bury Strangers en The Dears. Brengt verwoestende, luide en compromisloze garagerock.",
+      "spotifyUrl": "https://open.spotify.com/artist/4X9z5Xw3fJtPjOq8X1sQ2Y"
+    },
+    {
+      "id": "sat-3",
+      "day": "zaterdag",
+      "startTime": "13:30",
+      "endTime": "14:20",
+      "artist": "Straight Arrows",
+      "stage": "Mainstage",
+      "bio": "Australische garagepunk legendes. Vervormde gitaren, pakkende melodieën en vrolijke punkchaos uit Sydney.",
+      "spotifyUrl": "https://open.spotify.com/artist/1R8x2P8Qx4m1yQ9X8zK2a2"
+    },
+    {
+      "id": "sat-4",
+      "day": "zaterdag",
+      "startTime": "14:20",
+      "endTime": "15:05",
+      "artist": "Bob Log III",
+      "stage": "Titty Twister",
+      "bio": "Cult legende en one-man band fenomeen! Treedt op in een strak blauw jump-suit en een crashhelm met ingebouwde telefoonmicrofoon terwijl hij razendsnelle slide-guitar speelt.",
+      "spotifyUrl": "https://open.spotify.com/artist/2XhK5m49gK8lYgP7zQ9R22"
+    },
+    {
+      "id": "sat-5",
+      "day": "zaterdag",
+      "startTime": "15:05",
+      "endTime": "15:55",
+      "artist": "The Datsuns",
+      "stage": "Mainstage",
+      "bio": "High-energy hardrock giganten uit Nieuw-Zeeland. Scheurende gitaarsolo's, pompende basstoten en authentieke jaren '70 hardrock energie.",
+      "spotifyUrl": "https://open.spotify.com/artist/6S3x5fKz34m12Qp9W8eX22"
+    },
+    {
+      "id": "sat-6",
+      "day": "zaterdag",
+      "startTime": "15:55",
+      "endTime": "16:40",
+      "artist": "The Courettes",
+      "stage": "Titty Twister",
+      "bio": "Deens/Braziliaans duo dat verbluffende 60s garage-pop & Phil Spector 'Wall of Sound' neergiet op het publiek. Een van de meest gevraagde garagebands ter wereld.",
+      "spotifyUrl": "https://open.spotify.com/artist/01CchC6UqZlXbQdM5V3B2B"
+    },
+    {
+      "id": "sat-7",
+      "day": "zaterdag",
+      "startTime": "16:40",
+      "endTime": "17:30",
+      "artist": "The Bronx",
+      "stage": "Mainstage",
+      "bio": "Onstuitbaar hardcore-punk geweld uit Los Angeles. Riffs die door je ziel snijden en een zanger die gegarandeerd het publiek in duikt.",
+      "spotifyUrl": "https://open.spotify.com/artist/5P2m8S13xKl1yQ89mZ2K2c"
+    },
+    {
+      "id": "sat-8",
+      "day": "zaterdag",
+      "startTime": "16:40",
+      "endTime": "17:30",
+      "artist": "Toto & The Raw Deals",
+      "stage": "Bang Bang Stage",
+      "bio": "Authentieke rockabilly & 50s bop. Strakke upright bass, swingende drums en authentieke zang.",
+      "spotifyUrl": "https://open.spotify.com/artist/1RFoIsTuA1AU2H5oT6k22R"
+    },
+    {
+      "id": "sat-9",
+      "day": "zaterdag",
+      "startTime": "17:30",
+      "endTime": "18:20",
+      "artist": "Jon Spencer",
+      "stage": "Titty Twister",
+      "bio": "De absolute meester van de avant-garage, bekend van Jon Spencer Blues Explosion en Heavy Trash. Verwacht rauwe, bezeten rock 'n' roll.",
+      "spotifyUrl": "https://open.spotify.com/artist/7z2m6x12X9qX8M5aB3C2eF"
+    },
+    {
+      "id": "sat-10",
+      "day": "zaterdag",
+      "startTime": "18:25",
+      "endTime": "19:15",
+      "artist": "Sons",
+      "stage": "Mainstage",
+      "bio": "Belgische garagerock trots. Sinds het winnen van De Nieuwe Lichting slopen zij elk podium met hun snelle, opzwepende moshpit-anthem nummers.",
+      "spotifyUrl": "https://open.spotify.com/artist/4uGkIeWkL1B7KqQGqZ323l"
+    },
+    {
+      "id": "sat-11",
+      "day": "zaterdag",
+      "startTime": "18:25",
+      "endTime": "19:15",
+      "artist": "Deke Dickerson & The Whippersnappers",
+      "stage": "Bang Bang Stage",
+      "bio": "Gitaarvirtuoos, kenner van de gitaarhistorie en absolute koning van de hillbilly, country en rockabilly.",
+      "spotifyUrl": "https://open.spotify.com/artist/0R6C23GkQ4L5N681qXgY8b"
+    },
+    {
+      "id": "sat-12",
+      "day": "zaterdag",
+      "startTime": "19:20",
+      "endTime": "20:20",
+      "artist": "The Kids",
+      "stage": "Titty Twister",
+      "bio": "Belgische punkpioniers gevormd in 1976. Bekend van onverwoestbare klassiekers zoals 'There Will Be No Next Time' en 'Bloody Belgium'.",
+      "spotifyUrl": "https://open.spotify.com/artist/3P9x8S13mKl1yQ89mZ2K2d"
+    },
+    {
+      "id": "sat-13",
+      "day": "zaterdag",
+      "startTime": "20:25",
+      "endTime": "21:15",
+      "artist": "Osees",
+      "stage": "Mainstage",
+      "bio": "John Dwyer's niet te stoppen psych-garage-punk stoomwals uit San Francisco. Met twee drummers en oorverdovende energie op het podium.",
+      "spotifyUrl": "https://open.spotify.com/artist/142994L6fG0B2XvR1f8p9b"
+    },
+    {
+      "id": "sat-14",
+      "day": "zaterdag",
+      "startTime": "20:25",
+      "endTime": "21:15",
+      "artist": "Surfer Joe",
+      "stage": "Bang Bang Stage",
+      "bio": "De internationale ambassadeur van de moderne surf gitaar. Razendsnelle pluk-techniek en meeslepende instrumentalen.",
+      "spotifyUrl": "https://open.spotify.com/artist/2S2x8P8Qx4m1yQ9X8zK3b2"
+    },
+    {
+      "id": "sat-15",
+      "day": "zaterdag",
+      "startTime": "21:15",
+      "endTime": "22:05",
+      "artist": "Southern Culture On The Skids",
+      "stage": "Titty Twister",
+      "bio": "Feestelijke americana mix van surf, rockabilly, country en fried chicken! Al meer dan 30 jaar een garantie voor feest.",
+      "spotifyUrl": "https://open.spotify.com/artist/5P2m8S13xKl1yQ89mZ2K3e"
+    },
+    {
+      "id": "sat-16",
+      "day": "zaterdag",
+      "startTime": "22:05",
+      "endTime": "23:00",
+      "artist": "Cock Sparrer",
+      "stage": "Mainstage",
+      "bio": "Legendarische streetpunk & Oi! iconen uit Londen. Bekend van 'Where Are They Now' en 'England Belongs to Me'. Volle bak meezingen!",
+      "spotifyUrl": "https://open.spotify.com/artist/1R8x2P8Qx4m1yQ9X8zK3c3"
+    },
+    {
+      "id": "sat-17",
+      "day": "zaterdag",
+      "startTime": "22:05",
+      "endTime": "23:00",
+      "artist": "Slacktone",
+      "stage": "Bang Bang Stage",
+      "bio": "Extreem snelle, technische en moderne California surf music. Een meesterklasse in instrumentale gitaarbeheersing.",
+      "spotifyUrl": "https://open.spotify.com/artist/3P9x8S13mKl1yQ89mZ2K3f"
+    },
+    {
+      "id": "sat-18",
+      "day": "zaterdag",
+      "startTime": "23:05",
+      "endTime": "00:05",
+      "artist": "The Raveonettes",
+      "stage": "Titty Twister",
+      "bio": "De Deense duisternis vol noise-pop, fuzz gitaren en 60s harmonieën. Een stijlvol en hypnotiserend optreden.",
+      "spotifyUrl": "https://open.spotify.com/artist/4X9z5Xw3fJtPjOq8X1sQ3Z"
+    },
+    {
+      "id": "sat-19",
+      "day": "zaterdag",
+      "startTime": "00:05",
+      "endTime": "01:05",
+      "artist": "The Toy Dolls",
+      "stage": "Mainstage",
+      "bio": "Aanstekelijke, vrolijke punkrock met snelle gitaarsolo's en humor. Bekend van hun versie van 'Nellie the Elephant'.",
+      "spotifyUrl": "https://open.spotify.com/artist/2XhK5m49gK8lYgP7zQ9R33"
+    },
+    {
+      "id": "sun-1",
+      "day": "zondag",
+      "startTime": "12:30",
+      "endTime": "13:00",
+      "artist": "Provocador",
+      "stage": "Mainstage",
+      "bio": "Start van de zondag op de Mainstage. Rauwe rock 'n' roll om de kater weg te spelen.",
+      "spotifyUrl": "https://open.spotify.com/artist/6S3x5fKz34m12Qp9W8eX33"
+    },
+    {
+      "id": "sun-2",
+      "day": "zondag",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "artist": "Arrested Denial",
+      "stage": "Titty Twister",
+      "bio": "Duitse punkrock met straat-attitude en melodieuze meezingers.",
+      "spotifyUrl": "https://open.spotify.com/artist/01CchC6UqZlXbQdM5V3B3C"
+    },
+    {
+      "id": "sun-3",
+      "day": "zondag",
+      "startTime": "13:30",
+      "endTime": "14:10",
+      "artist": "Public House",
+      "stage": "Mainstage",
+      "bio": "Stevige pub rock 'n' roll in de stijl van Dr. Feelgood.",
+      "spotifyUrl": "https://open.spotify.com/artist/5P2m8S13xKl1yQ89mZ2K4f"
+    },
+    {
+      "id": "sun-4",
+      "day": "zondag",
+      "startTime": "13:30",
+      "endTime": "14:10",
+      "artist": "The Schizophonics",
+      "stage": "Bang Bang Stage",
+      "bio": "Misschien wel de meest wilde live-act op de planeet! Zanger Pat Beers voert acrobatische sprongen en split-spagaten uit terwijl hij scheurt op zijn gitaar.",
+      "spotifyUrl": "https://open.spotify.com/artist/1RFoIsTuA1AU2H5oT6k33S"
+    },
+    {
+      "id": "sun-5",
+      "day": "zondag",
+      "startTime": "14:10",
+      "endTime": "14:50",
+      "artist": "Nine Pound Hammer",
+      "stage": "Titty Twister",
+      "bio": "Klassieke cowpunk en ronkende rurale rock uit Kentucky.",
+      "spotifyUrl": "https://open.spotify.com/artist/7z2m6x12X9qX8M5aB3C3gH"
+    },
+    {
+      "id": "sun-6",
+      "day": "zondag",
+      "startTime": "14:50",
+      "endTime": "15:50",
+      "artist": "Sjock's Rendezvous Band",
+      "stage": "Mainstage",
+      "bio": "Speciale Sjock jubileum All-Star ervaring met gastoptredens van diverse festival-prominenten!",
+      "spotifyUrl": "https://open.spotify.com/artist/4uGkIeWkL1B7KqQGqZ334m"
+    },
+    {
+      "id": "sun-7",
+      "day": "zondag",
+      "startTime": "14:50",
+      "endTime": "15:35",
+      "artist": "The McCurdy Brothers",
+      "stage": "Bang Bang Stage",
+      "bio": "Roots, bluegrass en broederlijke vocal harmonieën op akoestische instrumenten.",
+      "spotifyUrl": "https://open.spotify.com/artist/0R6C23GkQ4L5N681qXgZ9c"
+    },
+    {
+      "id": "sun-8",
+      "day": "zondag",
+      "startTime": "15:50",
+      "endTime": "16:35",
+      "artist": "Street Dogs",
+      "stage": "Titty Twister",
+      "bio": "Boston's eervolle streetpunk legendes onder leiding van ex-Dropkick Murphys zanger Mike McColgan.",
+      "spotifyUrl": "https://open.spotify.com/artist/3P9x8S13mKl1yQ89mZ2K4g"
+    },
+    {
+      "id": "sun-9",
+      "day": "zondag",
+      "startTime": "16:35",
+      "endTime": "17:20",
+      "artist": "Cosmic Psychos",
+      "stage": "Mainstage",
+      "bio": "Australische fuzz-helden! Bekend van hun ongecompliceerde punkrock over bier, bulldozers en boerenleven.",
+      "spotifyUrl": "https://open.spotify.com/artist/142994L6fG0B2XvR1f8p0c"
+    },
+    {
+      "id": "sun-10",
+      "day": "zondag",
+      "startTime": "16:35",
+      "endTime": "17:20",
+      "artist": "Angry Zeta",
+      "stage": "Bang Bang Stage",
+      "bio": "Wild punk-bluegrass kwartet uit Buenos Aires, Argentinië. Banjo, viool en punkenergie op straatniveau.",
+      "spotifyUrl": "https://open.spotify.com/artist/2S2x8P8Qx4m1yQ9X8zK4c3"
+    },
+    {
+      "id": "sun-11",
+      "day": "zondag",
+      "startTime": "17:20",
+      "endTime": "18:05",
+      "artist": "Zeke",
+      "stage": "Titty Twister",
+      "bio": "Loeisnelle, keiharde thrash-rock 'n' roll uit Seattle. Geen pauzes tussen nummers, gewoon vol gas doorrazen.",
+      "spotifyUrl": "https://open.spotify.com/artist/5P2m8S13xKl1yQ89mZ2K5h"
+    },
+    {
+      "id": "sun-12",
+      "day": "zondag",
+      "startTime": "18:10",
+      "endTime": "18:55",
+      "artist": "The Paranoiacs",
+      "stage": "Mainstage",
+      "bio": "Belgische garagepunk pioniers die al sinds de jaren '80 zalen en weides plat spelen.",
+      "spotifyUrl": "https://open.spotify.com/artist/1R8x2P8Qx4m1yQ9X8zK4d4"
+    },
+    {
+      "id": "sun-13",
+      "day": "zondag",
+      "startTime": "18:10",
+      "endTime": "18:55",
+      "artist": "Rob Heron & The Tea Pad Orchestra",
+      "stage": "Bang Bang Stage",
+      "bio": "Western swing, blues, gypsy jazz en country uit Newcastle. Swingend, stijlvol en vol humor.",
+      "spotifyUrl": "https://open.spotify.com/artist/3P9x8S13mKl1yQ89mZ2K5i"
+    },
+    {
+      "id": "sun-14",
+      "day": "zondag",
+      "startTime": "19:00",
+      "endTime": "19:45",
+      "artist": "Dwarves",
+      "stage": "Titty Twister",
+      "bio": "Infaam, keihard en compromisloos punk-spektakel uit Chicago.",
+      "spotifyUrl": "https://open.spotify.com/artist/4X9z5Xw3fJtPjOq8X1sQ4A"
+    },
+    {
+      "id": "sun-15",
+      "day": "zondag",
+      "startTime": "19:50",
+      "endTime": "20:50",
+      "artist": "L7",
+      "stage": "Mainstage",
+      "bio": "Legendarische all-female grunge & punkkracht uit Los Angeles. Bekend van klassiekers als 'Shitlist' en 'Pretend We're Dead'.",
+      "spotifyUrl": "https://open.spotify.com/artist/2XhK5m49gK8lYgP7zQ9R44"
+    },
+    {
+      "id": "sun-16",
+      "day": "zondag",
+      "startTime": "19:50",
+      "endTime": "20:50",
+      "artist": "Jake Vaadeland & The Sturgeon River Boys",
+      "stage": "Bang Bang Stage",
+      "bio": "Traditionele 50s bluegrass & rockabilly virtuoos uit Canada met banjo en gitaar.",
+      "spotifyUrl": "https://open.spotify.com/artist/6S3x5fKz34m12Qp9W8eX44"
+    },
+    {
+      "id": "sun-17",
+      "day": "zondag",
+      "startTime": "20:55",
+      "endTime": "21:45",
+      "artist": "Mike McColgan and The Bomb Squad",
+      "stage": "Titty Twister",
+      "bio": "Het gloednieuwe punkproject van zanger Mike McColgan met rauwe energie en straat-hymnes.",
+      "spotifyUrl": "https://open.spotify.com/artist/01CchC6UqZlXbQdM5V3B4D"
+    },
+    {
+      "id": "sun-18",
+      "day": "zondag",
+      "startTime": "21:50",
+      "endTime": "22:55",
+      "artist": "Joan Jett and the Blackhearts",
+      "stage": "Mainstage",
+      "bio": "De ultieme afsluiter op de Mainstage! The Godmother of Rock 'n' Roll met onverwoestbare anthems als 'I Love Rock 'n' Roll', 'Bad Reputation' en 'Crimson and Clover'.",
+      "spotifyUrl": "https://open.spotify.com/artist/2qA279z49fK4B2M43xS31j"
+    },
+    {
+      "id": "sun-19",
+      "day": "zondag",
+      "startTime": "23:00",
+      "endTime": "23:50",
+      "artist": "Los Skarnales",
+      "stage": "Titty Twister",
+      "bio": "Tex-Mex ska, mambo, cumbia en rockabilly! De ultieme tropische afsluiter om Sjock dansend te beëindigen.",
+      "spotifyUrl": "https://open.spotify.com/artist/5P2m8S13xKl1yQ89mZ2K6j"
+    }
+  ]
+}
